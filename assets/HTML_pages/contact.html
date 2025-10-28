@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>MovieFlix - Contact Us</title>
+   <!-- icon of template -->
+<link rel="icon" href="">
+
+<!-- font-awesome -->
+<link rel="stylesheet" href="../css/all.min.css">
+
+<!-- bootstrap-css-file  -->
+<link rel="stylesheet" href="../css/bootstrap.min.css">
+
+<!-- main-stylesheet -->
+<link rel="stylesheet" href="../css/style.css">
+
+</head>
+<body class="bg-dark">
+   
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black fixed-top">
+    <div class="container">
+        <a class="navbar-brand text-danger fw-bold fs-3" href="./index.html">MovieAE</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item mx-3">
+                    <a class="nav-link text-white fw-bold" href="../../index.html">
+                        <i class="fas fa-home me-1"></i> Home
+                    </a>
+                </li>
+                <li class="nav-item mx-3">
+                    <a class="nav-link active text-white fw-bold" href="../HTML_pages/contact.html">
+                        <i class="fas fa-envelope me-1"></i> Contact
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+<!-- Contact Section -->
+<section class="contact-section py-5 mt-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-lg border-0">
+                    <div class="card-header bg-danger text-white py-3">
+                        <h2 class="mb-0 text-center">
+                            <i class="fas fa-envelope-open-text me-2"></i> Contact Us
+                        </h2>
+                    </div>
+                    <div class="card-body p-4">
+                        <form id="contactForm" novalidate>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="fas fa-user"></i>
+                                        </span>
+                                        <input type="text" class="form-control" id="name" required>
+                                    </div>
+                                    <div class="invalid-feedback" id="nameError">Please enter your name</div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">
+                                            <i class="fas fa-at"></i>
+                                        </span>
+                                        <input type="email" class="form-control" id="email" required>
+                                    </div>
+                                    <div class="invalid-feedback" id="emailError">Please enter a valid email</div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Phone Number (Optional)</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-phone"></i>
+                                    </span>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                                <div class="invalid-feedback" id="phoneError">Please enter a valid phone number</div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Your Message</label>
+                                <div class="input-group">
+                                    <span class="input-group-text">
+                                        <i class="fas fa-comment-dots"></i>
+                                    </span>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <div class="invalid-feedback" id="messageError">Please enter your message</div>
+                            </div>
+                            <div class="d-grid">
+                                <button type="submit" class="btn btn-danger btn-lg py-2">
+                                    <i class="fas fa-paper-plane me-2"></i> Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-black text-white py-4">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h3 class="text-danger mb-3">MovieAE</h3>
+                <p class="mb-0">Your ultimate source for movie information, ratings, and reviews.</p>
+            </div>
+            <div class="col-md-3 mb-4 mb-md-0">
+                <h5 class="mb-3">Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="../../index.html" class="text-white text-decoration-none">Home</a></li>
+                    <li class="mb-2"><a href="../HTML_pages/contact.html" class="text-white text-decoration-none">Contact</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5 class="mb-3">Connect With Us</h5>
+                <div class="social-icons">
+                    <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                    <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                </div>
+            </div>
+        </div>
+        <hr class="my-4 bg-secondary">
+        <div class="text-center">
+            <p class="mb-2">&copy; 2025 MovieAE. All rights reserved.</p>
+            <p class="mb-0">created by:Amira Ehab</p>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+   <script src="../js/bootstrap.bundle.min.js"></script>
+  
+   <script src="../js/contact.js"></script>
+ 
+</body>
+</html>

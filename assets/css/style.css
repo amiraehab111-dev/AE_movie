@@ -1,0 +1,134 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    padding-top: 70px;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                url('../imgs/hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+    margin-top: -70px;
+}
+
+/* Movie Cards */
+.movie-card {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    height: 380px;
+    cursor: pointer;
+}
+
+.movie-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.5);
+}
+
+.movie-card img {
+    width: 100%;
+    object-fit:contain;
+    transition: all 0.5s ease;
+    transform-style: preserve-3d; 
+}
+
+.movie-card:hover img {
+    transform: rotate(5deg) scale(1.3);
+    opacity: 0.5; 
+    filter: brightness(0.8); 
+}
+
+.movie-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    color: white;
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 0.3s ease;
+}
+
+.movie-card:hover .movie-info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.movie-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.movie-info p {
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+}
+
+.rating {
+    color: #f5b50a;
+    font-weight: bold;
+    display: inline-block;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+/* Loading Animation */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.movie-card {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Responsive Adjustments */
+
+@media (max-width: 768px) {
+    .movie-header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    
+    .movie-poster {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 15px;
+    }
+    
+    .movie-info {
+        text-align: center;
+        width: 100%;
+    }
+    
+    .movie-info h1 {
+        font-size: 1.5rem;
+        margin-bottom: 5px;
+    }
+    
+    .movie-content {
+        padding: 0 15px;
+    }
+    
+    .movie-content h3 {
+        font-size: 1.2rem;
+        margin: 15px 0 10px;
+        color: #e50914;
+    }
+    
+    .meta {
+        color: #777;
+        font-size: 0.9rem;
+    }
+}
